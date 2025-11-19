@@ -1,4 +1,5 @@
 # Demo API (Spring Boot)
+[![Java CI](https://github.com/RogerioTopers/ApiJava/actions/workflows/maven.yml/badge.svg)](https://github.com/RogerioTopers/ApiJava/actions)
 
 Projeto exemplo de uma API REST em Java usando Spring Boot.
 
