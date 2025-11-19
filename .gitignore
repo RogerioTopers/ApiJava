@@ -1,0 +1,16 @@
+# Maven
+/target/
+
+# IDEs
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IntelliJ
+out/

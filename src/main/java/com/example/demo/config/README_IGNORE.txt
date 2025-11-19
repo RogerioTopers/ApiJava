@@ -1,0 +1,1 @@
+Este arquivo existe para forçar a criação do pacote config caso queira adicionar configurações. Remova se não precisar.
