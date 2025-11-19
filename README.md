@@ -70,3 +70,6 @@ Endpoints principais:
 Observações:
 - Este projeto usa um repositório em memória para simplicidade. Para produção, substitua por JPA/DB.
 
+=======
+# ApiJava
+api de testes em java maven
